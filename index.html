@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <title>贺熙若 - 简历</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+  /* 使用本地已安装的 Noto CJK 字体；避免在线字体加载失败时替换字体 */
   
   * { margin: 0; padding: 0; box-sizing: border-box; }
   
   body {
-    font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     font-size: 9.5pt;
     line-height: 1.5;
     color: #2c2c2c;
@@ -34,7 +34,7 @@
   }
 
   .name {
-    font-family: "Noto Serif SC", "Songti SC", serif;
+    font-family: "Noto Serif CJK SC", "Songti SC", serif;
     font-size: 24pt;
     font-weight: 700;
     color: #1a1a1a;
@@ -119,7 +119,7 @@
     flex: 1;
   }
   .edu-school {
-    font-family: "Noto Serif SC", serif;
+    font-family: "Noto Serif CJK SC", serif;
     font-size: 10pt;
     font-weight: 600;
     color: #1a1a1a;
@@ -145,7 +145,7 @@
   .edu-date {
     font-size: 8.5pt;
     color: #aaa;
-    font-weight: 300;
+    font-weight: 400;
     white-space: nowrap;
     text-align: right;
     padding-left: 16px;
@@ -171,11 +171,11 @@
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    margin-bottom: 4px;
+    margin-bottom: 7px;
   }
   .exp-left { display: flex; align-items: baseline; gap: 8px; }
   .exp-company {
-    font-family: "Noto Serif SC", serif;
+    font-family: "Noto Serif CJK SC", serif;
     font-size: 10pt;
     font-weight: 600;
     color: #1a1a1a;
@@ -188,7 +188,7 @@
   .exp-date {
     font-size: 8.5pt;
     color: #aaa;
-    font-weight: 300;
+    font-weight: 400;
     white-space: nowrap;
     min-width: 110px;
     text-align: right;
@@ -215,7 +215,7 @@
   .exp-item-content {
     font-size: 9pt;
     color: #555;
-    font-weight: 300;
+    font-weight: 400;
   }
   .exp-item-content strong {
     font-weight: 600;
@@ -234,7 +234,7 @@
     gap: 4px;
     font-size: 8.5pt;
     color: #555;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.5;
     margin-right: 20px;
   }
@@ -247,6 +247,12 @@
     font-weight: 500;
     color: #333;
     white-space: nowrap;
+  }
+
+  /* 语言能力始终独占最后一行，其他技能排版不变 */
+  .skills-wrap .skill-tag:last-child {
+    flex-basis: 100%;
+    margin-right: 0;
   }
 
   /* ── Print ── */
@@ -277,7 +283,7 @@
       <span><a href="https://xiruohe-s-space.111407.xyz" target="_blank">个人主页</a></span>
     </div>
   </div>
-  <div class="photo-box"><img src="证件照.jpg" alt="证件照"></div>
+  <div class="photo-box"><img src="证件照.jpg" alt="证件照" onerror="this.style.visibility='hidden'"></div>
 </div>
 
 <!-- ══ EDUCATION ══ -->
@@ -307,7 +313,7 @@
   </div>
 
   <div class="profile">
-    聚焦 AI 与内容产品运营，具备创作者运营、内容供给及用户洞察经验，擅长结合数据与内容判断推动优质内容生产。
+    具备用户洞察、内容与产品运营、用户增长及营销传播经验；参与内容平台、消费电子及海外社区项目，能够结合用户需求与数据反馈推进业务落地。
   </div>
 </div>
 
@@ -321,19 +327,23 @@
         <span class="exp-company">快手</span>
         <span class="exp-role">快影产品运营实习生</span>
       </div>
-      <div class="exp-date">2026.05 – 至今</div>
+      <div class="exp-date">2026.05 – 2026.11</div>
     </div>
     <div class="exp-item">
       <span class="exp-item-label">内容供给策略与运营</span>
-      <span class="exp-item-content"> — 结合垂类内容表现与消费数据判断供给方向，落地暑期六大分栏征稿，持续优化各分栏内容方向与供给策略；累计征集非劣模板 7w+，带动季度日均非劣质供给达 3024（QoQ+7%），模板导出 1700w+。</span>
+      <span class="exp-item-content"> — 基于历史供需、用户消费表现及高使用模板拆解创作方向，推进 6 项暑期主题征稿与质量筛选；活动累计产出 <strong>7.5 万+条达标剪辑模板</strong>，用户使用模板导出视频数 <strong>1754 万+次</strong>。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">内容洞察与需求分析</span>
-      <span class="exp-item-content"> — 针对重点用户及创作者群体拆解高使用模板的内容特征，提炼情绪表达、低门槛形式、日常场景适配等需求；结合用户外呼、创作者调研及 TOP 模板分析，校准内容判断，沉淀重点人群的内容偏好与创作需求。</span>
+      <span class="exp-item-label">创作者招募与培育</span>
+      <span class="exp-item-content"> — 推进作者招募入池、社群承接、教程答疑及作品反馈；项目阶段新增 <strong>449 名作者</strong>、产出 <strong>4415 条达标剪辑模板</strong>；定向培育高潜作者，代表模板导出约 14 万次。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">创作者运营与 AI 能力培育</span>
-      <span class="exp-item-content"> — 通过调研识别创作者核心卡点与需求，落地模板师教程体系推动 AI 功能使用；持续迭代后 AI 教程转化率由 6.12% 提升至 14.8%，动作控制 2.0 模板供给环比 +14.4%；同步推进内容标签体系建设，优化优质内容生产与供需匹配。</span>
+      <span class="exp-item-label">用户洞察与需求分析</span>
+      <span class="exp-item-content"> — 面向重点人群开展调研，首轮触达 1880 人、获得 79 份有效反馈，后续聚焦核心人群收集 219 份反馈；结合 TOP50 高使用模板拆解，识别内容形式、使用场景及时效性需求差异。</span>
+    </div>
+    <div class="exp-item">
+      <span class="exp-item-label">AI 协作与商业化运营</span>
+      <span class="exp-item-content"> — 协同研发梳理 10 维内容标签，复核 50+ 个 AI 识别样本，利用 AI 自动化工作流辅助模板筛选、内容分层与数据播报；Q4 参与付费模板选品及作者激励，结合收入贡献与供给缺口判断补充方向。</span>
     </div>
   </div>
 
@@ -346,16 +356,16 @@
       <div class="exp-date">2026.01 – 2026.05</div>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">AI 功能营销与内容传播</span>
-      <span class="exp-item-content"> — 针对 AI 影像功能上市初期用户认知不足，围绕功能理解、使用场景及效果展示策划教程与案例类内容；联动 100+ 体验官参与内容共创，累计产出 2000+ 内容、带动 400w+ 社媒曝光。</span>
+      <span class="exp-item-label">AI 功能运营与内容传播</span>
+      <span class="exp-item-content"> — 针对 AI 影像功能上线初期的用户理解门槛，结合典型使用场景策划功能展示、教程与案例内容，联动体验官共创，将功能卖点转化为用户可参考的使用示范。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">创作者共创与分层运营</span>
-      <span class="exp-item-content"> — 搭建影像体验官运营机制，通过用户分层及「课代表」机制推动体验官规模由 30 人扩展至 100+；建立内容共创、主题运营及反馈渠道，沉淀 QA 文档与 SOP，支持体验官持续参与内容生产。</span>
+      <span class="exp-item-label">体验官共创与分层运营</span>
+      <span class="exp-item-content"> — 参与搭建影像体验官共创体系，通过用户分层与「课代表」机制组织主题共创、社群答疑及反馈，推动体验官规模从 30 人扩展至 100+；项目累计产出 <strong>2000+条内容</strong>、获得 <strong>400 万+社媒曝光</strong>。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">用户反馈与产品迭代</span>
-      <span class="exp-item-content"> — 收集手机影像功能 Bug 及 vivo 摄影 App 用户反馈，结合用户影响范围与问题优先级梳理需求方向，输出 15+ 项优化建议，其中 6 项进入产品优化流程。</span>
+      <span class="exp-item-label">用户反馈与产品优化</span>
+      <span class="exp-item-content"> — 收集手机影像功能及 vivo 摄影 App 的使用痛点与 Bug 反馈，依据影响范围和问题优先级梳理需求，提出 <strong>15+ 项优化建议</strong>，其中 <strong>6 项进入产品优化流程</strong>；沉淀用户反馈 QA 文档及运营 SOP。</span>
     </div>
   </div>
 
@@ -368,16 +378,16 @@
       <div class="exp-date">2025.05 – 2025.09</div>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">主播分层与人群洞察</span>
-      <span class="exp-item-content"> — 基于主播生命周期及参与行为数据，拆解新主播、活跃主播、流失主播等核心人群，识别不同阶段的参与痛点与需求差异，为后续人群圈选与运营策略制定提供依据。</span>
+      <span class="exp-item-label">用户分层与运营策略</span>
+      <span class="exp-item-content"> — 基于主播生命周期与玩法参与行为，拆解新主播、活跃主播与流失主播的参与差异，识别入门门槛、参与动力及收益感知等痛点，为人群圈选与分层触达策略提供依据。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">多渠道触达与主播激活</span>
-      <span class="exp-item-content"> — 围绕直播互动玩法参与链路，协同优化站内信、自见指示器、主播后台等多渠道触达方式；针对不同生命周期主播设计差异化运营机制，如新主播盲盒任务降低参与门槛、流失主播强化收益感知，推动主播参与与回流。</span>
+      <span class="exp-item-label">发行渠道与机制优化</span>
+      <span class="exp-item-content"> — 围绕直播互动玩法参与链路，协同优化站内信、主播端入口等多渠道触达；针对新主播通过盲盒任务引导降低参与门槛，面向流失主播强化收益沟通及召回激励，推动玩法参与与用户回流。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">数据跟踪与增长效果验证</span>
-      <span class="exp-item-content"> — 跟踪任务参与、创作者开播及流水等核心指标，持续分析活动效果并推动策略迭代；累计覆盖 50w+ 创作者，带动 231w 增量流水，实现 7k+ 名主播拉新&召回，日均新增有效开播 118 人。</span>
+      <span class="exp-item-label">数据跟踪与增长复盘</span>
+      <span class="exp-item-content"> — 持续跟踪任务参与、有效开播、召回与流水指标并复盘发行效果；项目累计触达 <strong>50 万+主播</strong>，拉新 <strong>3287 人</strong>、召回 <strong>4008 人</strong>，日均新增有效开播 118 人；同期业务流水增量约 231 万元。</span>
     </div>
   </div>
 
@@ -387,33 +397,15 @@
         <span class="exp-company">BIGO LIVE</span>
         <span class="exp-role">海外内容生态运营实习生</span>
       </div>
-      <div class="exp-date">2024.05 – 2024.09</div>
+      <div class="exp-date">2024.06 – 2024.09</div>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">海外内容趋势洞察</span>
-      <span class="exp-item-content"> — 对比 TikTok、Instagram 与站内内容分布，分析北美用户内容偏好，挖掘目标内容方向并输出选题建议。</span>
+      <span class="exp-item-label">海外用户洞察与内容本土化</span>
+      <span class="exp-item-content"> — 对比 TikTok、Instagram 与站内内容趋势，分析北美用户偏好、提出选题建议，协同设计团队迭代 30+ 组本土化传播素材。</span>
     </div>
     <div class="exp-item">
-      <span class="exp-item-label">社区营销活动</span>
-      <span class="exp-item-content"> — 独立策划并落地 #BigoLiveMoments 等社区活动，负责创意、传播及复盘全流程，累计带动 15w+ 用户参与、总曝光 200w+。</span>
-    </div>
-    <div class="exp-item">
-      <span class="exp-item-label">本土化内容优化</span>
-      <span class="exp-item-content"> — 基于北美用户视觉偏好洞察，协同设计团队完成 30+ 组本土化素材迭代，优化落地页传播效果。</span>
-    </div>
-  </div>
-
-  <div class="exp-block">
-    <div class="exp-header">
-      <div class="exp-left">
-        <span class="exp-company">芒果TV</span>
-        <span class="exp-role">内容产品推广实习生</span>
-      </div>
-      <div class="exp-date">2023.06 – 2023.09</div>
-    </div>
-    <div class="exp-item">
-        <span class="exp-item-label">内容营销与用户传播</span>
-      <span class="exp-item-content"> — 围绕头部剧集宣推参与内容策划与用户传播，产出 20+ 篇宣推物料，累计覆盖 5 亿+ 话题曝光。</span>
+      <span class="exp-item-label">UGC 活动策划与传播</span>
+      <span class="exp-item-content"> — 独立策划并执行 #BigoLiveMoments 等社区活动，负责创意、传播与复盘；项目累计吸引 <strong>15 万+用户参与</strong>、获得 <strong>200 万+曝光</strong>。</span>
     </div>
   </div>
 </div>
@@ -422,14 +414,12 @@
 <div class="section">
   <div class="section-title">技能</div>
   <div class="skills-wrap">
-    <span class="skill-tag"><span class="skill-label">AI 应用与内容生产</span>ChatGPT、DeepSeek、即梦、Midjourney、Prompt 设计，AI 辅助内容创作与运营方案产出</span>
-    <span class="skill-tag"><span class="skill-label">数据分析</span>Excel、SQL 基础、Python 基础，数据清洗与可视化</span>
-    <span class="skill-tag"><span class="skill-label">内容创作与设计</span>Figma、Photoshop、Final Cut Pro、剪映，影视制作与内容策划</span>
-    <span class="skill-tag"><span class="skill-label">语言能力</span>英语：IELTS 6.5，具备英文内容分析与跨文化用户研究经验</span>
+    <span class="skill-tag"><span class="skill-label">用户研究与数据</span>用户访谈 / 问卷、用户分层、Excel、SQL / Python 基础</span>
+    <span class="skill-tag"><span class="skill-label">AI 工具应用</span>ChatGPT、DeepSeek、即梦、Midjourney、AI 工作流搭建</span>
+    <span class="skill-tag"><span class="skill-label">内容创作与设计</span>Figma、Photoshop、Final Cut Pro、剪映</span>
+    <span class="skill-tag"><span class="skill-label">语言能力</span>英语 IELTS 6.5，可进行英文办公沟通</span>
   </div>
 </div>
 
-<script type="text/javascript" src="/accessproxy_statics/h5_fp.js" defer></script>
-<script type="text/javascript" src="/accessproxy_statics/wm.js" defer></script>
 </body>
 </html>
