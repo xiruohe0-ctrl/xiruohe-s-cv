@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <title>贺熙若 - 简历</title>
 <style>
-  /* 使用本地已安装的 Noto CJK 字体；避免在线字体加载失败时替换字体 */
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
   
   * { margin: 0; padding: 0; box-sizing: border-box; }
   
   body {
-    font-family: "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     font-size: 9.5pt;
     line-height: 1.5;
     color: #2c2c2c;
@@ -34,7 +34,7 @@
   }
 
   .name {
-    font-family: "Noto Serif CJK SC", "Songti SC", serif;
+    font-family: "Noto Serif SC", "Songti SC", serif;
     font-size: 24pt;
     font-weight: 700;
     color: #1a1a1a;
@@ -119,7 +119,7 @@
     flex: 1;
   }
   .edu-school {
-    font-family: "Noto Serif CJK SC", serif;
+    font-family: "Noto Serif SC", serif;
     font-size: 10pt;
     font-weight: 600;
     color: #1a1a1a;
@@ -145,7 +145,7 @@
   .edu-date {
     font-size: 8.5pt;
     color: #aaa;
-    font-weight: 400;
+    font-weight: 300;
     white-space: nowrap;
     text-align: right;
     padding-left: 16px;
@@ -171,11 +171,11 @@
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    margin-bottom: 7px;
+    margin-bottom: 4px;
   }
   .exp-left { display: flex; align-items: baseline; gap: 8px; }
   .exp-company {
-    font-family: "Noto Serif CJK SC", serif;
+    font-family: "Noto Serif SC", serif;
     font-size: 10pt;
     font-weight: 600;
     color: #1a1a1a;
@@ -188,7 +188,7 @@
   .exp-date {
     font-size: 8.5pt;
     color: #aaa;
-    font-weight: 400;
+    font-weight: 300;
     white-space: nowrap;
     min-width: 110px;
     text-align: right;
@@ -216,7 +216,7 @@
   .exp-item-content {
     font-size: 9pt;
     color: #555;
-    font-weight: 400;
+    font-weight: 300;
   }
   .exp-item-content strong {
     font-weight: 600;
@@ -231,13 +231,14 @@
   .skill-tag {
     display: grid;
     grid-template-columns: 88px 6px minmax(0, 1fr);
-    padding-left: 12px;
-    position: relative;
     column-gap: 5px;
     align-items: baseline;
+    padding-left: 12px;
+    position: relative;
     font-size: 8.5pt;
-    line-height: 1.5;
     color: #555;
+    font-weight: 300;
+    line-height: 1.5;
   }
   .skill-label {
     font-weight: 500;
@@ -273,7 +274,7 @@
       <span><a href="https://xiruohe-s-space.111407.xyz" target="_blank">个人主页</a></span>
     </div>
   </div>
-  <div class="photo-box"><img src="证件照.jpg" alt="证件照" onerror="this.style.visibility='hidden'"></div>
+  <div class="photo-box"><img src="证件照.jpg" alt="证件照"></div>
 </div>
 
 <!-- ══ EDUCATION ══ -->
