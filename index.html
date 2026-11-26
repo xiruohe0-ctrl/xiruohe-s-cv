@@ -224,35 +224,26 @@
 
   /* ── Skills ── */
   .skills-wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 0;
+    display: grid;
+    gap: 2px;
   }
   .skill-tag {
-    display: inline-flex;
+    display: grid;
+    grid-template-columns: 14px 88px 6px minmax(0, 1fr);
+    column-gap: 5px;
     align-items: baseline;
-    gap: 4px;
     font-size: 8.5pt;
-    color: #555;
-    font-weight: 400;
     line-height: 1.5;
-    margin-right: 20px;
+    color: #555;
   }
   .skill-tag::before {
     content: "·";
     color: #ccc;
-    margin-right: 4px;
   }
   .skill-label {
     font-weight: 500;
     color: #333;
     white-space: nowrap;
-  }
-
-  /* 语言能力始终独占最后一行，其他技能排版不变 */
-  .skills-wrap .skill-tag:last-child {
-    flex-basis: 100%;
-    margin-right: 0;
   }
 
   /* ── Print ── */
@@ -408,16 +399,29 @@
       <span class="exp-item-content"> — 独立策划并执行 #BigoLiveMoments 等社区活动，负责创意、传播与复盘；项目累计吸引 <strong>15 万+用户参与</strong>、获得 <strong>200 万+曝光</strong>。</span>
     </div>
   </div>
+  <div class="exp-block">
+    <div class="exp-header">
+      <div class="exp-left">
+        <span class="exp-company">芒果TV</span>
+        <span class="exp-role">内容产品推广实习生</span>
+      </div>
+      <div class="exp-date">2023.06 – 2023.09</div>
+    </div>
+    <div class="exp-item">
+      <span class="exp-item-label">内容营销与用户传播</span>
+      <span class="exp-item-content"> — 围绕《我的人间烟火》等剧集参与选题策划与用户传播，累计产出 20+ 篇宣推物料。</span>
+    </div>
+  </div>
 </div>
 
 <!-- ══ SKILLS ══ -->
 <div class="section">
   <div class="section-title">技能</div>
   <div class="skills-wrap">
-    <span class="skill-tag"><span class="skill-label">用户研究与数据</span>用户访谈 / 问卷、用户分层、Excel、SQL / Python 基础</span>
-    <span class="skill-tag"><span class="skill-label">AI 工具应用</span>ChatGPT、DeepSeek、即梦、Midjourney、AI 工作流搭建</span>
-    <span class="skill-tag"><span class="skill-label">内容创作与设计</span>Figma、Photoshop、Final Cut Pro、剪映</span>
-    <span class="skill-tag"><span class="skill-label">语言能力</span>英语 IELTS 6.5，可进行英文办公沟通</span>
+    <span class="skill-tag"><span class="skill-label">用户研究与数据</span><span>-</span><span>用户访谈 / 问卷、用户分层、Excel、SQL / Python 基础</span></span>
+    <span class="skill-tag"><span class="skill-label">AI 工具应用</span><span>-</span><span>ChatGPT、DeepSeek、即梦、Midjourney、AI 工作流搭建</span></span>
+    <span class="skill-tag"><span class="skill-label">内容创作与设计</span><span>-</span><span>Figma、Photoshop、Final Cut Pro、剪映</span></span>
+    <span class="skill-tag"><span class="skill-label">语言能力</span><span>-</span><span>英语 IELTS 6.5，可进行英文办公沟通</span></span>
   </div>
 </div>
 
