@@ -200,7 +200,8 @@
     position: relative;
     line-height: 1.45;
   }
-  .exp-item::before {
+  .exp-item::before,
+  .skill-tag::before {
     content: "·";
     position: absolute;
     left: 0;
@@ -229,7 +230,9 @@
   }
   .skill-tag {
     display: grid;
-    grid-template-columns: 100px 6px minmax(0, 1fr);
+    grid-template-columns: 88px 6px minmax(0, 1fr);
+    padding-left: 12px;
+    position: relative;
     column-gap: 5px;
     align-items: baseline;
     font-size: 8.5pt;
